@@ -1,9 +1,9 @@
-import NxWelcome from './nx-welcome';
+import Login from '../auth/Login';
 
 export function App() {
   return (
     <div>
-      <NxWelcome title="@org/frontend" />
+     <Login/>
     </div>
   );
 }
